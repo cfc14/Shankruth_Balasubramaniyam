@@ -45,3 +45,5 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 .hero-grid>div{min-width:0}.brand{overflow-wrap:normal;white-space:nowrap}
 .project-thumb-contain img,.project-media img{object-fit:contain}
 @media(max-width:400px){.brand{font-size:.85rem}}
+
+.project-thumb{position:relative}.thumb-caption{position:absolute;bottom:0;left:0;right:0;padding:8px 12px;background:rgba(255,255,255,.94);color:var(--muted);font-size:.72rem;line-height:1.4}
