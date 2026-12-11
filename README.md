@@ -8,9 +8,11 @@ projects. Each project card opens a dedicated long-form page:
 - Energy-aware AUV guidance and control
 - Risk-aware maritime navigation
 
-The linked justification memo identifies the intended employer audience,
+The standalone justification memo identifies the intended employer audience,
 emphasizes six core robotics skills, and explains the portfolio's content and
-design choices. Each project page uses the same skill language in its sidebar.
+design choices. It is meant to be submitted separately rather than displayed in
+the employer-facing navigation. Each project page uses the same skill language
+in its sidebar.
 
 Each project page contains a project image and a technical figure or conceptual
 visual. The AUV and ASV figures include source attribution in their captions.
