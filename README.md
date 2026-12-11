@@ -10,8 +10,7 @@ projects. Each project card opens a dedicated long-form page:
 
 The standalone justification memo identifies the intended employer audience,
 emphasizes six core robotics skills, and explains the portfolio's content and
-design choices. It is meant to be submitted separately rather than displayed in
-the employer-facing navigation. Each project page uses the same skill language
+design choices. The supplied PDF is linked separately beside the CV in the navigation. Each project page uses the same skill language
 in its sidebar.
 
 Each project page contains a project image and a technical figure or conceptual
