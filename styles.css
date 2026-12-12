@@ -47,3 +47,29 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 @media(max-width:400px){.brand{font-size:.85rem}}
 
 .project-thumb{position:relative}.thumb-caption{position:absolute;bottom:0;left:0;right:0;padding:8px 12px;background:rgba(255,255,255,.94);color:var(--muted);font-size:.72rem;line-height:1.4}
+
+/* Align project highlights with the title and appointment details. */
+.project-main>.container{width:min(1280px,calc(100% - 64px))}
+.project-hero{grid-template-columns:240px minmax(0,1fr) 210px;gap:32px;align-items:start}
+.project-hero .project-summary{display:block;margin:0;padding:22px;grid-column:1;grid-row:1}
+.project-hero .project-summary>div+div{margin-top:26px}
+.project-heading{grid-column:2;grid-row:1;min-width:0}
+.project-hero h1{font-size:clamp(2.2rem,4vw,3.8rem)}
+.project-hero .project-facts{grid-column:3;grid-row:1;padding-left:24px}
+@media(max-width:1050px){
+.project-hero{grid-template-columns:minmax(0,1fr) 220px}
+.project-heading{grid-column:1;grid-row:1}
+.project-hero .project-facts{grid-column:2;grid-row:1}
+.project-hero .project-summary{display:grid;grid-template-columns:1fr 1fr;gap:32px;grid-column:1/-1;grid-row:2}
+.project-hero .project-summary>div+div{margin-top:0}
+}
+@media(max-width:700px){
+.project-main>.container{width:calc(100% - 48px)}
+.project-hero{grid-template-columns:1fr}
+.project-heading{grid-column:1;grid-row:1}
+.project-hero .project-facts{grid-column:1;grid-row:2;padding:24px 0 0}
+.project-hero .project-summary{grid-column:1;grid-row:3;grid-template-columns:1fr;gap:24px}
+}
+
+.project-hero .project-summary{font-size:.88rem;line-height:1.5;padding:18px}.project-hero .project-summary h2{font-size:.72rem;margin-bottom:10px}.project-hero .project-summary li+li{margin-top:6px}.project-hero .project-summary>div+div{margin-top:20px}
+@media(max-width:1050px){.project-hero .project-summary>div+div{margin-top:0}}
