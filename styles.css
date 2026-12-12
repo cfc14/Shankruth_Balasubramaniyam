@@ -73,3 +73,5 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 
 .project-hero .project-summary{font-size:.88rem;line-height:1.5;padding:18px}.project-hero .project-summary h2{font-size:.72rem;margin-bottom:10px}.project-hero .project-summary li+li{margin-top:6px}.project-hero .project-summary>div+div{margin-top:20px}
 @media(max-width:1050px){.project-hero .project-summary>div+div{margin-top:0}}
+
+.project-introduction{max-width:800px;margin:36px auto 0}.project-introduction h2{font-size:2rem;margin:0 0 20px}.project-introduction p{font-size:1.08rem;color:#273142}
