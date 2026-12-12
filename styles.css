@@ -48,30 +48,41 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 
 .project-thumb{position:relative}.thumb-caption{position:absolute;bottom:0;left:0;right:0;padding:8px 12px;background:rgba(255,255,255,.94);color:var(--muted);font-size:.72rem;line-height:1.4}
 
-/* Align project highlights with the title and appointment details. */
-.project-main>.container{width:min(1280px,calc(100% - 64px))}
-.project-hero{grid-template-columns:240px minmax(0,1fr) 210px;gap:32px;align-items:start}
-.project-hero .project-summary{display:block;margin:0;padding:22px;grid-column:1;grid-row:1}
-.project-hero .project-summary>div+div{margin-top:26px}
-.project-heading{grid-column:2;grid-row:1;min-width:0}
-.project-hero h1{font-size:clamp(2.2rem,4vw,3.8rem)}
-.project-hero .project-facts{grid-column:3;grid-row:1;padding-left:24px}
-@media(max-width:1050px){
-.project-hero{grid-template-columns:minmax(0,1fr) 220px}
-.project-heading{grid-column:1;grid-row:1}
-.project-hero .project-facts{grid-column:2;grid-row:1}
-.project-hero .project-summary{display:grid;grid-template-columns:1fr 1fr;gap:32px;grid-column:1/-1;grid-row:2}
-.project-hero .project-summary>div+div{margin-top:0}
+/* Continuous project content beside one consolidated sidebar. */
+.project-main>.container{width:min(1200px,calc(100% - 64px))}
+.project-main{padding-top:40px}.breadcrumb{margin-bottom:32px}
+.project-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:40px;align-items:start}
+.project-content{min-width:0}
+.project-content .project-hero{display:block;padding-bottom:24px;text-align:center}
+.project-heading{min-width:0}
+.project-content .project-hero h1{font-size:clamp(2.2rem,3.6vw,3.5rem);margin:12px 0 20px}
+.project-deck{font-size:1.1rem;margin:0 auto;max-width:680px}
+.project-introduction{max-width:none;margin:28px 0 0}
+.project-introduction h2{font-size:2rem;margin:0 0 18px}
+.project-introduction p{font-size:1.08rem;color:#273142;margin-bottom:0}
+.project-content .project-media{margin:32px 0}
+.project-content .project-body{display:block;padding-top:0}
+.project-content .project-copy{max-width:none}
+.project-copy h2{margin-top:36px}
+.project-sidebar .project-summary{display:block;margin:0;padding:22px;font-size:.9rem;line-height:1.5}
+.project-sidebar .project-summary h2{font-size:.75rem;margin-bottom:12px}
+.project-sidebar .project-summary>div+div{margin-top:24px}
+.project-sidebar .project-facts{margin-top:24px;padding:22px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.project-sidebar .project-facts div+div{margin-top:16px}
+.next-project{margin-top:40px}
+@media(max-width:900px){
+.project-layout{grid-template-columns:1fr;gap:28px}
+.project-content{display:contents}
+.project-content .project-hero{grid-row:1}
+.project-sidebar{grid-row:2;display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:start}
+.project-sidebar .project-facts{margin:0}
+.project-introduction{margin:0}
+.project-content .project-media{margin:0}
+.project-content .project-body{min-width:0}
 }
-@media(max-width:700px){
-.project-main>.container{width:calc(100% - 48px)}
-.project-hero{grid-template-columns:1fr}
-.project-heading{grid-column:1;grid-row:1}
-.project-hero .project-facts{grid-column:1;grid-row:2;padding:24px 0 0}
-.project-hero .project-summary{grid-column:1;grid-row:3;grid-template-columns:1fr;gap:24px}
+@media(max-width:600px){
+.project-main>.container{width:calc(100% - 40px)}
+.project-sidebar{grid-template-columns:1fr;gap:16px}
+.project-sidebar .project-summary{padding:20px}
+.project-content .project-hero h1{font-size:2.2rem}
 }
-
-.project-hero .project-summary{font-size:.88rem;line-height:1.5;padding:18px}.project-hero .project-summary h2{font-size:.72rem;margin-bottom:10px}.project-hero .project-summary li+li{margin-top:6px}.project-hero .project-summary>div+div{margin-top:20px}
-@media(max-width:1050px){.project-hero .project-summary>div+div{margin-top:0}}
-
-.project-introduction{max-width:800px;margin:36px auto 0}.project-introduction h2{font-size:2rem;margin:0 0 20px}.project-introduction p{font-size:1.08rem;color:#273142}
